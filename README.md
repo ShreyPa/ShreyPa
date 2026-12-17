@@ -24,15 +24,15 @@ I'm a CS student who likes figuring out how the pieces of a system fit together:
 
 #### ☁️ [TinyCloud](https://github.com/ShreyPa/TinyCloud)
 A lightweight container management platform. A Flask REST API keeps application records in PostgreSQL in sync with real Docker containers. You can start, stop, inspect and link containers, and only containers labelled as managed can be touched.
-- 48 automated tests covering the API, Docker operations and database integration
+- 49 automated tests covering the API, Docker operations and database integration
 - CI with GitHub Actions; local setup with Docker Compose
 
 `Python` · `Flask` · `PostgreSQL` · `Docker` · `pytest` · `GitHub Actions`
 
 #### 🛒 [E-Commerce Store](https://github.com/ShreyPa/e-commerce-project) *(in progress)*
-A full-stack store backend with payments and caching.
+A full-stack store backend with JWT authentication, with Redis caching and Stripe payments next.
 
-`Node.js` · `Express` · `MongoDB` · `Redis` · `Stripe` · `Tailwind`
+`Node.js` · `Express` · `MongoDB` · `JWT` · `Redis` · `Stripe`
 
 #### 🤖 Robotics
 - **National OBotz Robotics Olympiad 🏆:** an award-winning autonomous rover with obstacle avoidance and a waste-collection system
